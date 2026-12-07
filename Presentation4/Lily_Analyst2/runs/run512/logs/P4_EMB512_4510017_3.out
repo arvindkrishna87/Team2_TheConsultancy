@@ -1,0 +1,71 @@
+Job ID: 4510017_3  EMBED_DIM=512
+Start time: Wed Dec  2 13:53:02 CST 2026
+Random seed set to 42
+Using CPU
+All 3808 non-standard file names were handled.
+Inferred pooled_dim=1536 from /projects/e32998/patch_embeddings
+================================================================================
+OUTER TEST GROUP D
+================================================================================
+Loading 87614 embeddings from /projects/e32998/patch_embeddings into memory...
+  loaded 10000/87614
+  loaded 20000/87614
+  loaded 30000/87614
+  loaded 40000/87614
+  loaded 50000/87614
+  loaded 60000/87614
+  loaded 70000/87614
+  loaded 80000/87614
+  loaded 87614/87614
+Embedding cache ready: 87614 vectors
+... [trimmed for GitHub: full log on Quest in /home/oky0687/stat390/p4_choice2/runs/] ...
+EXCLUDED 2 patch(es) with no embedding: case_97_unmatched_10_h&e_patch49.png, case_97_unmatched_10_h&e_patch50.png
+EXCLUDED 1 patch(es) with no embedding: case_97_match_3_sox10_patch34.png
+EXCLUDED 1 patch(es) with no embedding: case_3_unmatched_3_h&e_patch35.png
+EXCLUDED 4 patch(es) with no embedding: case_5_unmatched_1_h&e_patch100.png, case_5_unmatched_1_h&e_patch101.png, case_5_unmatched_1_h&e_patch131.png, case_5_unmatched_1_h&e_patch99.png
+EXCLUDED 1 patch(es) with no embedding: case_5_match_1_sox10_patch0.png
+EXCLUDED 3 patch(es) with no embedding: case_23_match_1_sox10_patch1.png, case_23_match_1_sox10_patch18.png, case_23_match_1_sox10_patch33.png
+EXCLUDED 2 patch(es) with no embedding: case_32_unmatched_2_h&e_patch22.png, case_32_unmatched_2_h&e_patch23.png
+EXCLUDED 3 patch(es) with no embedding: case_041_match_1_h&e_patch1.png, case_041_match_1_h&e_patch5.png, case_041_match_1_h&e_patch6.png
+EXCLUDED 1 patch(es) with no embedding: case_041_match_1_melan_patch7.png
+EXCLUDED 5 patch(es) with no embedding: case_42_match_2_h&e_patch22.png, case_42_match_2_h&e_patch23.png, case_42_match_2_h&e_patch27.png, case_42_match_2_h&e_patch3.png, case_42_match_2_h&e_patch5.png
+EXCLUDED 9 patch(es) with no embedding: case_42_match_2_melan_patch12.png, case_42_match_2_melan_patch13.png, case_42_match_2_melan_patch19.png, case_42_match_2_melan_patch21.png, case_42_match_2_melan_patch28.png, case_42_match_2_melan_patch31.png, case_42_match_2_melan_patch5.png, case_42_match_2_melan_patch8.png, case_42_match_2_melan_patch9.png
+EXCLUDED 3 patch(es) with no embedding: case_42_match_2_sox10_patch13.png, case_42_match_2_sox10_patch14.png, case_42_match_2_sox10_patch15.png
+EXCLUDED 3 patch(es) with no embedding: case_45_match_1_h&e_patch35.png, case_45_match_1_h&e_patch36.png, case_45_match_1_h&e_patch46.png
+EXCLUDED 27 patch(es) with no embedding: case_45_match_1_melan_patch2.png, case_45_match_1_melan_patch3.png, case_45_match_1_melan_patch38.png, case_45_match_1_melan_patch39.png, case_45_match_1_melan_patch4.png, case_45_match_1_melan_patch42.png, case_45_match_1_melan_patch45.png, case_45_match_1_melan_patch46.png, case_45_match_1_melan_patch47.png, case_45_match_1_melan_patch48.png, case_45_match_1_melan_patch49.png, case_45_match_1_melan_patch5.png, case_45_match_1_melan_patch50.png, case_45_match_1_melan_patch51.png, case_45_match_1_melan_patch52.png, case_45_match_1_melan_patch53.png, case_45_match_1_melan_patch54.png, case_45_match_1_melan_patch58.png, case_45_match_1_melan_patch6.png, case_45_match_1_melan_patch60.png, case_45_match_1_melan_patch65.png, case_45_match_1_melan_patch66.png, case_45_match_1_melan_patch67.png, case_45_match_1_melan_patch69.png, case_45_match_1_melan_patch7.png, case_45_match_1_melan_patch8.png, case_45_match_1_melan_patch9.png
+EXCLUDED 23 patch(es) with no embedding: case_45_match_1_sox10_patch0.png, case_45_match_1_sox10_patch1.png, case_45_match_1_sox10_patch11.png, case_45_match_1_sox10_patch16.png, case_45_match_1_sox10_patch21.png, case_45_match_1_sox10_patch26.png, case_45_match_1_sox10_patch27.png, case_45_match_1_sox10_patch3.png, case_45_match_1_sox10_patch36.png, case_45_match_1_sox10_patch39.png, case_45_match_1_sox10_patch4.png, case_45_match_1_sox10_patch41.png, case_45_match_1_sox10_patch45.png, case_45_match_1_sox10_patch46.png, case_45_match_1_sox10_patch47.png, case_45_match_1_sox10_patch48.png, case_45_match_1_sox10_patch49.png, case_45_match_1_sox10_patch50.png, case_45_match_1_sox10_patch51.png, case_45_match_1_sox10_patch52.png, case_45_match_1_sox10_patch53.png, case_45_match_1_sox10_patch6.png, case_45_match_1_sox10_patch9.png
+EXCLUDED 5 patch(es) with no embedding: case_46_match_1_melan_patch11.png, case_46_match_1_melan_patch12.png, case_46_match_1_melan_patch15.png, case_46_match_1_melan_patch16.png, case_46_match_1_melan_patch17.png
+EXCLUDED 19 patch(es) with no embedding: case_46_match_1_sox10_patch0.png, case_46_match_1_sox10_patch1.png, case_46_match_1_sox10_patch10.png, case_46_match_1_sox10_patch11.png, case_46_match_1_sox10_patch14.png, case_46_match_1_sox10_patch15.png, case_46_match_1_sox10_patch16.png, case_46_match_1_sox10_patch17.png, case_46_match_1_sox10_patch18.png, case_46_match_1_sox10_patch19.png, case_46_match_1_sox10_patch2.png, case_46_match_1_sox10_patch20.png, case_46_match_1_sox10_patch21.png, case_46_match_1_sox10_patch22.png, case_46_match_1_sox10_patch3.png, case_46_match_1_sox10_patch4.png, case_46_match_1_sox10_patch5.png, case_46_match_1_sox10_patch8.png, case_46_match_1_sox10_patch9.png
+EXCLUDED 3 patch(es) with no embedding: case_49_match_1_h&e_patch43.png, case_49_match_1_h&e_patch44.png, case_49_match_1_h&e_patch45.png
+EXCLUDED 1 patch(es) with no embedding: case_059_match_1_melan_patch9.png
+EXCLUDED 2 patch(es) with no embedding: case_97_unmatched_10_h&e_patch49.png, case_97_unmatched_10_h&e_patch50.png
+EXCLUDED 1 patch(es) with no embedding: case_97_match_3_sox10_patch34.png
+  refit epoch 1/8 train_loss=0.6809 test_loss=0.5138
+  refit epoch 2/8 train_loss=0.3451 test_loss=0.3704
+  refit epoch 3/8 train_loss=0.1758 test_loss=0.3072
+  refit epoch 4/8 train_loss=0.0463 test_loss=0.3003
+  refit epoch 5/8 train_loss=0.0055 test_loss=0.3194
+  refit epoch 6/8 train_loss=0.0014 test_loss=0.3881
+  refit epoch 7/8 train_loss=0.0008 test_loss=0.4099
+  refit epoch 8/8 train_loss=0.0005 test_loss=0.4344
+EXCLUDED 1 patch(es) with no embedding: case_3_unmatched_3_h&e_patch35.png
+EXCLUDED 4 patch(es) with no embedding: case_5_unmatched_1_h&e_patch100.png, case_5_unmatched_1_h&e_patch101.png, case_5_unmatched_1_h&e_patch131.png, case_5_unmatched_1_h&e_patch99.png
+EXCLUDED 1 patch(es) with no embedding: case_5_match_1_sox10_patch0.png
+EXCLUDED 3 patch(es) with no embedding: case_23_match_1_sox10_patch1.png, case_23_match_1_sox10_patch18.png, case_23_match_1_sox10_patch33.png
+EXCLUDED 2 patch(es) with no embedding: case_32_unmatched_2_h&e_patch22.png, case_32_unmatched_2_h&e_patch23.png
+EXCLUDED 3 patch(es) with no embedding: case_041_match_1_h&e_patch1.png, case_041_match_1_h&e_patch5.png, case_041_match_1_h&e_patch6.png
+EXCLUDED 1 patch(es) with no embedding: case_041_match_1_melan_patch7.png
+EXCLUDED 5 patch(es) with no embedding: case_42_match_2_h&e_patch22.png, case_42_match_2_h&e_patch23.png, case_42_match_2_h&e_patch27.png, case_42_match_2_h&e_patch3.png, case_42_match_2_h&e_patch5.png
+EXCLUDED 9 patch(es) with no embedding: case_42_match_2_melan_patch12.png, case_42_match_2_melan_patch13.png, case_42_match_2_melan_patch19.png, case_42_match_2_melan_patch21.png, case_42_match_2_melan_patch28.png, case_42_match_2_melan_patch31.png, case_42_match_2_melan_patch5.png, case_42_match_2_melan_patch8.png, case_42_match_2_melan_patch9.png
+EXCLUDED 3 patch(es) with no embedding: case_42_match_2_sox10_patch13.png, case_42_match_2_sox10_patch14.png, case_42_match_2_sox10_patch15.png
+EXCLUDED 3 patch(es) with no embedding: case_45_match_1_h&e_patch35.png, case_45_match_1_h&e_patch36.png, case_45_match_1_h&e_patch46.png
+EXCLUDED 27 patch(es) with no embedding: case_45_match_1_melan_patch2.png, case_45_match_1_melan_patch3.png, case_45_match_1_melan_patch38.png, case_45_match_1_melan_patch39.png, case_45_match_1_melan_patch4.png, case_45_match_1_melan_patch42.png, case_45_match_1_melan_patch45.png, case_45_match_1_melan_patch46.png, case_45_match_1_melan_patch47.png, case_45_match_1_melan_patch48.png, case_45_match_1_melan_patch49.png, case_45_match_1_melan_patch5.png, case_45_match_1_melan_patch50.png, case_45_match_1_melan_patch51.png, case_45_match_1_melan_patch52.png, case_45_match_1_melan_patch53.png, case_45_match_1_melan_patch54.png, case_45_match_1_melan_patch58.png, case_45_match_1_melan_patch6.png, case_45_match_1_melan_patch60.png, case_45_match_1_melan_patch65.png, case_45_match_1_melan_patch66.png, case_45_match_1_melan_patch67.png, case_45_match_1_melan_patch69.png, case_45_match_1_melan_patch7.png, case_45_match_1_melan_patch8.png, case_45_match_1_melan_patch9.png
+EXCLUDED 23 patch(es) with no embedding: case_45_match_1_sox10_patch0.png, case_45_match_1_sox10_patch1.png, case_45_match_1_sox10_patch11.png, case_45_match_1_sox10_patch16.png, case_45_match_1_sox10_patch21.png, case_45_match_1_sox10_patch26.png, case_45_match_1_sox10_patch27.png, case_45_match_1_sox10_patch3.png, case_45_match_1_sox10_patch36.png, case_45_match_1_sox10_patch39.png, case_45_match_1_sox10_patch4.png, case_45_match_1_sox10_patch41.png, case_45_match_1_sox10_patch45.png, case_45_match_1_sox10_patch46.png, case_45_match_1_sox10_patch47.png, case_45_match_1_sox10_patch48.png, case_45_match_1_sox10_patch49.png, case_45_match_1_sox10_patch50.png, case_45_match_1_sox10_patch51.png, case_45_match_1_sox10_patch52.png, case_45_match_1_sox10_patch53.png, case_45_match_1_sox10_patch6.png, case_45_match_1_sox10_patch9.png
+EXCLUDED 5 patch(es) with no embedding: case_46_match_1_melan_patch11.png, case_46_match_1_melan_patch12.png, case_46_match_1_melan_patch15.png, case_46_match_1_melan_patch16.png, case_46_match_1_melan_patch17.png
+EXCLUDED 19 patch(es) with no embedding: case_46_match_1_sox10_patch0.png, case_46_match_1_sox10_patch1.png, case_46_match_1_sox10_patch10.png, case_46_match_1_sox10_patch11.png, case_46_match_1_sox10_patch14.png, case_46_match_1_sox10_patch15.png, case_46_match_1_sox10_patch16.png, case_46_match_1_sox10_patch17.png, case_46_match_1_sox10_patch18.png, case_46_match_1_sox10_patch19.png, case_46_match_1_sox10_patch2.png, case_46_match_1_sox10_patch20.png, case_46_match_1_sox10_patch21.png, case_46_match_1_sox10_patch22.png, case_46_match_1_sox10_patch3.png, case_46_match_1_sox10_patch4.png, case_46_match_1_sox10_patch5.png, case_46_match_1_sox10_patch8.png, case_46_match_1_sox10_patch9.png
+EXCLUDED 3 patch(es) with no embedding: case_49_match_1_h&e_patch43.png, case_49_match_1_h&e_patch44.png, case_49_match_1_h&e_patch45.png
+EXCLUDED 1 patch(es) with no embedding: case_059_match_1_melan_patch9.png
+EXCLUDED 2 patch(es) with no embedding: case_97_unmatched_10_h&e_patch49.png, case_97_unmatched_10_h&e_patch50.png
+EXCLUDED 1 patch(es) with no embedding: case_97_match_3_sox10_patch34.png
+Outer D reported epoch 8: accuracy=0.9474 benign_recall=0.8571 high_grade_recall=1.0000
+End time: Wed Dec  2 18:20:20 CST 2026
