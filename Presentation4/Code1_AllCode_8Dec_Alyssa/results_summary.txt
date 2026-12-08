@@ -1,0 +1,155 @@
+Outer A boundary check:
+  learning_rate=0.000949214 is within the upper 5% of [1e-05, 0.001]; upper bound becomes 0.01
+  weight_decay=0 is an allowed search point, not an edge
+  entropy_lambda=0 is an allowed search point, not an edge
+Outer A: rerunning 40 trials with widened bounds.
+Enqueued 16 scrambled Sobol trials in nested_cv_runs_embed128/outer_A/study_widened
+
+================================================================================
+Trial 0
+--
+Removed 39 unselected trials' inner-model files from nested_cv_runs_embed128/outer_A/study_widened/curves
+Refit outer A on 79 cases for 11 epochs, learning rates ['0.0042', '0.0042', '0.0042', '0.0042', '0.0042', '0.0042', '0.0042', '0.0042', '0.0042', '0.0042', '0.0042']. The held-out group is not used until the refit is finished.
+EXCLUDED 1 patch(es) with no embedding: case_008_unmatched_2_h&e_patch32.png
+EXCLUDED 1 patch(es) with no embedding: case_070_match_4_h&e_patch66.png
+--
+Outer A REFIT (epoch 11): accuracy=1.0000 benign_recall=1.0000 high_grade_recall=1.0000
+Ensemble outer A: the 4 inner models of trial 27 at epoch 11 (validated on B, C, D, E); no refit.
+EXCLUDED 33 patch(es) with no embedding: case_4_unmatched_2_h&e_patch107.png, case_4_unmatched_2_h&e_patch113.png, case_4_unmatched_2_h&e_patch116.png, case_4_unmatched_2_h&e_patch118.png, case_4_unmatched_2_h&e_patch119.png, case_4_unmatched_2_h&e_patch120.png, case_4_unmatched_2_h&e_patch123.png, case_4_unmatched_2_h&e_patch124.png, case_4_unmatched_2_h&e_patch125.png, case_4_unmatched_2_h&e_patch126.png, case_4_unmatched_2_h&e_patch127.png, case_4_unmatched_2_h&e_patch129.png, case_4_unmatched_2_h&e_patch135.png, case_4_unmatched_2_h&e_patch177.png, case_4_unmatched_2_h&e_patch226.png, case_4_unmatched_2_h&e_patch227.png, case_4_unmatched_2_h&e_patch228.png, case_4_unmatched_2_h&e_patch77.png, case_4_unmatched_2_h&e_patch80.png, case_4_unmatched_2_h&e_patch81.png, case_4_unmatched_2_h&e_patch82.png, case_4_unmatched_2_h&e_patch83.png, case_4_unmatched_2_h&e_patch84.png, case_4_unmatched_2_h&e_patch85.png, case_4_unmatched_2_h&e_patch87.png, case_4_unmatched_2_h&e_patch89.png, case_4_unmatched_2_h&e_patch90.png, case_4_unmatched_2_h&e_patch91.png, case_4_unmatched_2_h&e_patch92.png, case_4_unmatched_2_h&e_patch93.png, case_4_unmatched_2_h&e_patch94.png, case_4_unmatched_2_h&e_patch95.png, case_4_unmatched_2_h&e_patch96.png
+EXCLUDED 2 patch(es) with no embedding: case_4_match_1_melan_patch25.png, case_4_match_1_melan_patch27.png
+--
+Outer A ENSEMBLE (mean of 4): accuracy=1.0000 benign_recall=1.0000 high_grade_recall=1.0000 | majority vote accuracy=1.0000
+Wrote nested_cv_runs_embed128/nested_results_refit.csv
+Wrote nested_cv_runs_embed128/nested_results_ensemble.csv
+Wrote nested_cv_runs_embed128/nested_results_refit.csv
+--
+Outer B boundary check:
+  weight_decay=0 is an allowed search point, not an edge
+  entropy_lambda=0 is an allowed search point, not an edge
+  classifier_dropout=0.000503388 is near the legal lower bound 0; the range is not widened
+Removed 39 unselected trials' inner-model files from nested_cv_runs_embed128/outer_B/study/curves
+Refit outer B on 79 cases for 9 epochs, learning rates ['0.000789', '0.000789', '0.000789', '0.000789', '0.000789', '0.000789', '0.000789', '0.000789', '0.000789']. The held-out group is not used until the refit is finished.
+EXCLUDED 1 patch(es) with no embedding: case_070_match_4_h&e_patch66.png
+--
+Outer B REFIT (epoch 9): accuracy=0.8500 benign_recall=0.8571 high_grade_recall=0.8462
+Ensemble outer B: the 4 inner models of trial 18 at epoch 9 (validated on A, C, D, E); no refit.
+EXCLUDED 1 patch(es) with no embedding: case_11_match_1_h&e_patch79.png
+EXCLUDED 1 patch(es) with no embedding: case_11_unmatched_3_h&e_patch8.png
+--
+Outer B ENSEMBLE (mean of 4): accuracy=0.8500 benign_recall=0.8571 high_grade_recall=0.8462 | majority vote accuracy=0.8500
+End time: Tue Dec  1 14:28:34 CST 2026  exit status: 0
+--
+Outer C boundary check:
+  weight_decay=0 is an allowed search point, not an edge
+  entropy_lambda=0 is an allowed search point, not an edge
+Removed 39 unselected trials' inner-model files from nested_cv_runs_embed128/outer_C/study/curves
+--
+Outer C REFIT (epoch 8): accuracy=0.9500 benign_recall=1.0000 high_grade_recall=0.9231
+Ensemble outer C: the 4 inner models of trial 8 at epoch 8 (validated on A, B, D, E); no refit.
+EXCLUDED 1 patch(es) with no embedding: case_008_unmatched_2_h&e_patch32.png
+EXCLUDED 2 patch(es) with no embedding: case_008_unmatched_3_h&e_patch36.png, case_008_unmatched_3_h&e_patch40.png
+--
+Outer C ENSEMBLE (mean of 4): accuracy=1.0000 benign_recall=1.0000 high_grade_recall=1.0000 | majority vote accuracy=1.0000
+End time: Tue Dec  1 15:44:35 CST 2026  exit status: 0
+--
+Outer D boundary check:
+Removed 39 unselected trials' inner-model files from nested_cv_runs_embed128/outer_D/study/curves
+Refit outer D on 80 cases for 15 epochs, learning rates ['0.00027', '0.00027', '0.00027', '0.00027', '0.00027', '0.00027', '0.00027', '0.00027', '0.00027', '0.00027', '0.00027', '0.00027', '0.00027', '0.00027', '0.00027']. The held-out group is not used until the refit is finished.
+EXCLUDED 1 patch(es) with no embedding: case_79_match_1_h&e_patch0.png
+--
+Outer D REFIT (epoch 15): accuracy=0.9474 benign_recall=0.8571 high_grade_recall=1.0000
+Ensemble outer D: the 4 inner models of trial 3 at epoch 15 (validated on A, B, C, E); no refit.
+EXCLUDED 1 patch(es) with no embedding: case_3_unmatched_3_h&e_patch35.png
+EXCLUDED 4 patch(es) with no embedding: case_5_unmatched_1_h&e_patch100.png, case_5_unmatched_1_h&e_patch101.png, case_5_unmatched_1_h&e_patch131.png, case_5_unmatched_1_h&e_patch99.png
+--
+Outer D ENSEMBLE (mean of 4): accuracy=0.9474 benign_recall=0.8571 high_grade_recall=1.0000 | majority vote accuracy=0.9474
+End time: Tue Dec  1 15:59:53 CST 2026  exit status: 0
+--
+Outer E boundary check:
+  weight_decay=0 is an allowed search point, not an edge
+  entropy_lambda=0 is an allowed search point, not an edge
+Removed 39 unselected trials' inner-model files from nested_cv_runs_embed128/outer_E/study/curves
+--
+Outer E REFIT (epoch 9): accuracy=0.9500 benign_recall=0.8571 high_grade_recall=1.0000
+Ensemble outer E: the 4 inner models of trial 34 at epoch 9 (validated on A, B, C, D); no refit.
+EXCLUDED 2 patch(es) with no embedding: case_12_unmatched_1_melan_patch25.png, case_12_unmatched_1_melan_patch26.png
+EXCLUDED 4 patch(es) with no embedding: case_17_match_1_h&e_patch1.png, case_17_match_1_h&e_patch7.png, case_17_match_1_h&e_patch8.png, case_17_match_1_h&e_patch9.png
+--
+Outer E ENSEMBLE (mean of 4): accuracy=0.9500 benign_recall=0.8571 high_grade_recall=1.0000 | majority vote accuracy=0.9500
+End time: Tue Dec  1 16:22:14 CST 2026  exit status: 0
+--
+Outer A boundary check:
+  learning_rate=0.000978388 is within the upper 5% of [1e-05, 0.001]; upper bound becomes 0.01
+  entropy_lambda=0 is an allowed search point, not an edge
+Outer A: rerunning 40 trials with widened bounds.
+Enqueued 16 scrambled Sobol trials in nested_cv_runs_embed512/outer_A/study_widened
+
+================================================================================
+Trial 0
+--
+Removed 39 unselected trials' inner-model files from nested_cv_runs_embed512/outer_A/study_widened/curves
+Refit outer A on 79 cases for 8 epochs, learning rates ['0.000755', '0.000755', '0.000755', '0.000755', '0.000755', '0.000755', '0.000755', '0.000755']. The held-out group is not used until the refit is finished.
+EXCLUDED 1 patch(es) with no embedding: case_008_unmatched_2_h&e_patch32.png
+EXCLUDED 2 patch(es) with no embedding: case_008_unmatched_3_h&e_patch36.png, case_008_unmatched_3_h&e_patch40.png
+--
+Outer A REFIT (epoch 8): accuracy=1.0000 benign_recall=1.0000 high_grade_recall=1.0000
+Ensemble outer A: the 4 inner models of trial 31 at epoch 8 (validated on B, C, D, E); no refit.
+EXCLUDED 33 patch(es) with no embedding: case_4_unmatched_2_h&e_patch107.png, case_4_unmatched_2_h&e_patch113.png, case_4_unmatched_2_h&e_patch116.png, case_4_unmatched_2_h&e_patch118.png, case_4_unmatched_2_h&e_patch119.png, case_4_unmatched_2_h&e_patch120.png, case_4_unmatched_2_h&e_patch123.png, case_4_unmatched_2_h&e_patch124.png, case_4_unmatched_2_h&e_patch125.png, case_4_unmatched_2_h&e_patch126.png, case_4_unmatched_2_h&e_patch127.png, case_4_unmatched_2_h&e_patch129.png, case_4_unmatched_2_h&e_patch135.png, case_4_unmatched_2_h&e_patch177.png, case_4_unmatched_2_h&e_patch226.png, case_4_unmatched_2_h&e_patch227.png, case_4_unmatched_2_h&e_patch228.png, case_4_unmatched_2_h&e_patch77.png, case_4_unmatched_2_h&e_patch80.png, case_4_unmatched_2_h&e_patch81.png, case_4_unmatched_2_h&e_patch82.png, case_4_unmatched_2_h&e_patch83.png, case_4_unmatched_2_h&e_patch84.png, case_4_unmatched_2_h&e_patch85.png, case_4_unmatched_2_h&e_patch87.png, case_4_unmatched_2_h&e_patch89.png, case_4_unmatched_2_h&e_patch90.png, case_4_unmatched_2_h&e_patch91.png, case_4_unmatched_2_h&e_patch92.png, case_4_unmatched_2_h&e_patch93.png, case_4_unmatched_2_h&e_patch94.png, case_4_unmatched_2_h&e_patch95.png, case_4_unmatched_2_h&e_patch96.png
+EXCLUDED 2 patch(es) with no embedding: case_4_match_1_melan_patch25.png, case_4_match_1_melan_patch27.png
+--
+Outer A ENSEMBLE (mean of 4): accuracy=1.0000 benign_recall=1.0000 high_grade_recall=1.0000 | majority vote accuracy=1.0000
+Wrote nested_cv_runs_embed512/nested_results_refit.csv
+Wrote nested_cv_runs_embed512/nested_results_ensemble.csv
+Wrote nested_cv_runs_embed512/nested_results_refit.csv
+--
+Outer B boundary check:
+  weight_decay=0 is an allowed search point, not an edge
+Removed 39 unselected trials' inner-model files from nested_cv_runs_embed512/outer_B/study/curves
+Refit outer B on 79 cases for 11 epochs, learning rates ['0.000206', '0.000206', '0.000206', '0.000206', '0.000206', '0.000206', '0.000206', '0.000206', '0.000206', '0.000206', '0.000206']. The held-out group is not used until the refit is finished.
+--
+Outer B REFIT (epoch 11): accuracy=0.8500 benign_recall=0.8571 high_grade_recall=0.8462
+Ensemble outer B: the 4 inner models of trial 38 at epoch 11 (validated on A, C, D, E); no refit.
+EXCLUDED 1 patch(es) with no embedding: case_11_match_1_h&e_patch79.png
+EXCLUDED 1 patch(es) with no embedding: case_11_unmatched_3_h&e_patch8.png
+--
+Outer B ENSEMBLE (mean of 4): accuracy=0.8500 benign_recall=0.8571 high_grade_recall=0.8462 | majority vote accuracy=0.8500
+End time: Tue Dec  1 15:30:16 CST 2026  exit status: 0
+--
+Outer C boundary check:
+  weight_decay=0 is an allowed search point, not an edge
+Removed 39 unselected trials' inner-model files from nested_cv_runs_embed512/outer_C/study/curves
+Refit outer C on 79 cases for 9 epochs, learning rates ['0.000316', '0.000316', '0.000316', '0.000316', '0.000316', '0.000316', '0.000316', '0.000316', '0.000316']. The held-out group is not used until the refit is finished.
+--
+Outer C REFIT (epoch 9): accuracy=1.0000 benign_recall=1.0000 high_grade_recall=1.0000
+Ensemble outer C: the 4 inner models of trial 30 at epoch 9 (validated on A, B, D, E); no refit.
+EXCLUDED 1 patch(es) with no embedding: case_008_unmatched_2_h&e_patch32.png
+EXCLUDED 2 patch(es) with no embedding: case_008_unmatched_3_h&e_patch36.png, case_008_unmatched_3_h&e_patch40.png
+--
+Outer C ENSEMBLE (mean of 4): accuracy=1.0000 benign_recall=1.0000 high_grade_recall=1.0000 | majority vote accuracy=1.0000
+End time: Tue Dec  1 17:38:51 CST 2026  exit status: 0
+--
+Outer D boundary check:
+  weight_decay=0 is an allowed search point, not an edge
+  entropy_lambda=0 is an allowed search point, not an edge
+Removed 39 unselected trials' inner-model files from nested_cv_runs_embed512/outer_D/study/curves
+--
+Outer D REFIT (epoch 8): accuracy=0.9474 benign_recall=0.8571 high_grade_recall=1.0000
+Ensemble outer D: the 4 inner models of trial 8 at epoch 8 (validated on A, B, C, E); no refit.
+EXCLUDED 1 patch(es) with no embedding: case_3_unmatched_3_h&e_patch35.png
+EXCLUDED 4 patch(es) with no embedding: case_5_unmatched_1_h&e_patch100.png, case_5_unmatched_1_h&e_patch101.png, case_5_unmatched_1_h&e_patch131.png, case_5_unmatched_1_h&e_patch99.png
+--
+Outer D ENSEMBLE (mean of 4): accuracy=0.9474 benign_recall=0.8571 high_grade_recall=1.0000 | majority vote accuracy=0.9474
+End time: Tue Dec  1 19:05:44 CST 2026  exit status: 0
+--
+Outer E boundary check:
+Removed 39 unselected trials' inner-model files from nested_cv_runs_embed512/outer_E/study/curves
+Refit outer E on 79 cases for 9 epochs, learning rates ['8.13e-05', '8.13e-05', '8.13e-05', '8.13e-05', '8.13e-05', '8.13e-05', '8.13e-05', '8.13e-05', '8.13e-05']. The held-out group is not used until the refit is finished.
+EXCLUDED 3 patch(es) with no embedding: case_041_match_1_h&e_patch1.png, case_041_match_1_h&e_patch5.png, case_041_match_1_h&e_patch6.png
+--
+Outer E REFIT (epoch 9): accuracy=0.9500 benign_recall=0.8571 high_grade_recall=1.0000
+Ensemble outer E: the 4 inner models of trial 30 at epoch 9 (validated on A, B, C, D); no refit.
+EXCLUDED 2 patch(es) with no embedding: case_12_unmatched_1_melan_patch25.png, case_12_unmatched_1_melan_patch26.png
+EXCLUDED 4 patch(es) with no embedding: case_17_match_1_h&e_patch1.png, case_17_match_1_h&e_patch7.png, case_17_match_1_h&e_patch8.png, case_17_match_1_h&e_patch9.png
+--
+Outer E ENSEMBLE (mean of 4): accuracy=0.9500 benign_recall=0.8571 high_grade_recall=1.0000 | majority vote accuracy=0.9500
+End time: Tue Dec  1 19:07:26 CST 2026  exit status: 0
