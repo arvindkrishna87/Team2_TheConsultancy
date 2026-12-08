@@ -1,0 +1,6 @@
+Exact McNemar test, refit vs ensemble (same 99 cases)
+  refit right, ensemble wrong: 0
+  ensemble right, refit wrong: 0
+  two-sided p = 1.0000
+Only the discordant cases carry information; with few of them the test has
+little power, so a large p means 'no evidence of a difference', not 'equal'.

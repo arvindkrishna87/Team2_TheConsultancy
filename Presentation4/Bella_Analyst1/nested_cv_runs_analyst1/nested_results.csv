@@ -1,0 +1,9 @@
+outer_test_fold,selected_configuration,accuracy,benign_recall,high_grade_recall
+A,"{""learning_rate"": 0.0007550298101507429, ""weight_decay"": 0.0, ""classifier_dropout"": 0.3506548002866341, ""entropy_lambda"": 0.021890799973466345, ""projector_dropout"": 0.13425063530403547, ""selected_epochs"": 8}",1.0,1.0,1.0
+B,"{""learning_rate"": 0.00020551434654861311, ""weight_decay"": 0.0, ""classifier_dropout"": 0.34795420614899175, ""entropy_lambda"": 0.002103093805327398, ""projector_dropout"": 0.18313234499602338, ""selected_epochs"": 11}",0.85,0.8571428571428571,0.8461538461538461
+C,"{""learning_rate"": 0.0003161481090172207, ""weight_decay"": 0.0, ""classifier_dropout"": 0.19387464478191022, ""entropy_lambda"": 0.02473374199215971, ""projector_dropout"": 0.26214732801432905, ""selected_epochs"": 9}",1.0,1.0,1.0
+D,"{""learning_rate"": 0.0004870865037631054, ""weight_decay"": 0.0, ""classifier_dropout"": 0.07345131039619446, ""entropy_lambda"": 0.0, ""projector_dropout"": 0.19511835277080536, ""selected_epochs"": 8}",0.9473684210526315,0.8571428571428571,1.0
+E,"{""learning_rate"": 8.125229557480014e-05, ""weight_decay"": 0.0005419909849110924, ""classifier_dropout"": 0.07304172956241312, ""entropy_lambda"": 0.02792264527999884, ""projector_dropout"": 0.034132240296435426, ""selected_epochs"": 9}",0.95,0.8571428571428571,1.0
+pooled,differs by fold,0.9494949494949495,0.9142857142857143,0.96875
+range_min,,0.85,0.8571428571428571,0.8461538461538461
+range_max,,1.0,1.0,1.0
